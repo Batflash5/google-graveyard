@@ -1,0 +1,29 @@
+{
+  "name": "google-graveyard-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Google Graveyard – fetch, enrich, save, and serve discontinued Google products",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsx src/index.ts",
+    "demo": "node demo-agent.mjs",
+    "demo:fresh": "npm run build && node demo-agent.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "@google/generative-ai": "^0.21.0",
+    "zod": "^3.23.8",
+    "node-fetch": "^3.3.2",
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "open": "^10.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "@types/node": "^20.12.7",
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "tsx": "^4.10.2"
+  }
+}
